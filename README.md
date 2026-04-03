@@ -32,6 +32,16 @@ python app.py
 
 ---
 
+## 📸 Visual Demo (Jarvis in Action)
+
+| **Query: Order Status** | **Query: Returns & Policies** |
+|:---:|:---:|
+| ![Order Status](screenshots/demo1.jpg) | ![Returns](screenshots/demo2.png) |
+| **Query: Refund Process** | **Live VAD & Peak Detection** |
+| ![Refund Policy](screenshots/demo3.jpg) | ![VAD Debug](screenshots/demo4.jpg) |
+
+---
+
 ## 🛠 Features
 - **Jarvis Mode**: Real-time streaming (LLM starts speaking before it finishes thinking).
 - **Grounded AI**: Strictly uses `orders.json` and `policies.json` to prevent hallucinations.
