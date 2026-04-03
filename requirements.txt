@@ -1,0 +1,14 @@
+faster-whisper
+edge-tts
+pyaudio
+silero-vad
+google-generativeai
+fastapi
+uvicorn
+python-dotenv
+numpy
+scipy
+pydantic
+aiofiles
+python-multipart
+pygame
